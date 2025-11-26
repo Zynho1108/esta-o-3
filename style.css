@@ -1,0 +1,60 @@
+:root {
+  --bg: #f0f0f0;
+  --text: #222;
+  --accent: #0077ff;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  transition: background 0.4s ease, color 0.4s ease;
+}
+
+header {
+  background: var(--accent);
+  padding: 20px;
+  text-align: center;
+  color: white;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+main {
+  padding: 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+h2 {
+  margin-top: 0;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+ul {
+  padding-left: 20px;
+  line-height: 1.8;
+}
+
+button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+  background: var(--accent);
+  color: white;
+  transition: 0.3s;
+}
+
+button:hover {
+  filter: brightness(1.2);
+}

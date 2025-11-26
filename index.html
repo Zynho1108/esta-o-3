@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FastLog - Painel de Controle</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>FastLog</header>
+
+  <main>
+    <div class="card">
+      <h2>O que é um painel de controle?</h2>
+      <p>
+        Um painel de controle é uma interface centralizada onde você acompanha, 
+        gerencia e organiza informações importantes de forma rápida e visual. 
+        Aqui na FastLog, ele ajuda a controlar pedidos, estoque e processos logísticos.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Itens no Estoque</h2>
+      <ul>
+        <li><strong>Pedido 1:</strong> Celular</li>
+        <li><strong>Pedido 2:</strong> Notebook</li>
+        <li><strong>Pedido 3:</strong> Caixa de som</li>
+        <li><strong>Pedido 4:</strong> Fones de ouvido</li>
+        <li><strong>Pedido 5:</strong> Tablet</li>
+      </ul>
+    </div>
+
+    <button onclick="trocarTema()">Alterar Tema</button>
+  </main>
+
+  <script>
+    let modo = 0;
+
+    function trocarTema() {
+      modo = (modo + 1) % 3;
+
+      if (modo === 0) {
+        document.documentElement.style.setProperty('--bg', '#f0f0f0');
+        document.documentElement.style.setProperty('--text', '#222');
+        document.documentElement.style.setProperty('--accent', '#0077ff');
+      }
+
+      if (modo === 1) {
+        document.documentElement.style.setProperty('--bg', '#1a1a1a');
+        document.documentElement.style.setProperty('--text', '#f5f5f5');
+        document.documentElement.style.setProperty('--accent', '#ff9900');
+      }
+
+      if (modo === 2) {
+        document.documentElement.style.setProperty('--bg', '#fff2e6');
+        document.documentElement.style.setProperty('--text', '#4a2c00');
+        document.documentElement.style.setProperty('--accent', '#e65c00');
+      }
+    }
+  </script>
+</body>
+</html>
